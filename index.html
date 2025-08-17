@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Portfolio</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight">Arindam Ghosh</span></h1>
+                <h2>I'm a <span class="typed-text"></span></h2>
+                <p>Welcome to my portfolio website. I create amazing digital experiences.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary-btn">View My Work</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/MayurMer27413/Portfoleo" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/mayur-mer-6a93b7307/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="media/WhatsApp Image 2025-08-17 at 10.09.04 AM.jpeg" alt="Profile Picture">
+                </div>
+                <div class="about-text">
+                    <h3>Who am I?</h3>
+                    <p>As a highly motivated and skilled professional, I have gained valuable experience in both Full Stack Development and Graphic Design
+ during my internships. I am proficient in working with the MERN stack (MongoDB, Express.js, React, Node.js) to build robust web
+ applications, as well as developing training modules and conducting problem-solving tasks related to system functionality</p>
+                    <p> Additionally,
+ I have a strong foundation in Docker and Containerization, and am passionate about applying innovative solutions to real-world
+ challenges and to explore all kinds of new technologies</p>
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <span>Name:</span>
+                            <span>Arindam Ghosh</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Email:</span>
+                            <span>ghosharindam2822@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Location:</span>
+                            <span>India</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Availability:</span>
+                            <span>Available for freelance</span>
+                        </div>
+                    </div>
+                    <a href="media/Arindam___Ghosh___Resume__1_.pdf" download class="btn primary-btn">Download CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Projects</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="app">App Development</button>
+                <button class="filter-btn" data-filter="design">CLI</button>
+            </div>
+            <div class="projects-grid">
+                <!-- EduSahayak Project -->
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="media/image.png" alt="EduSahayak Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>TechTriad</h3>
+                        <p>Web Development</p>
+                        <div class="project-links">
+                            <a href="projects/edusahayak.html" target="_blank"><i class="fas fa-link"></i></a>
+                            <a href="https://github.com/Arindamghosh32/techtriad" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="media/WhatsApp Image 2025-08-17 at 10.27.23 AM.jpeg" alt="Project 2">
+                    </div>
+                    <div class="project-info">
+                        <h3>Habit Tracker</h3>
+                        <p>PWA Development</p>
+                        <div class="project-links">
+                            <a href="https://habit-tracker-frontend-two.vercel.app/" target="_blank"><i class="fas fa-link"></i></a>
+                            <a href="https://github.com/Arindamghosh32/habit-tracker" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card" data-category="design">
+                    <div class="project-img">
+                        <img src="media/WhatsApp Image 2025-08-17 at 10.46.02 AM.jpeg" alt="Project 3">
+                    </div>
+                    <div class="project-info">
+                        <h3>Relational Database</h3>
+                        <p>CLI Development</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fas fa-link"></i></a>
+                            <a href="https://github.com/Gourav-334/Tosbit" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card" data-category="app">
+                    <div class="project-img">
+                        <img src="media/WhatsApp Image 2025-08-17 at 5.35.45 PM.jpeg" alt="Project 4">
+                    </div>
+                    <div class="project-info">
+                        <h3>Weather App</h3>
+                        <p>App Development(React Native)</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fas fa-link"></i></a>
+                            <a href="https://github.com/Arindamghosh32/Weatherapp" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card" data-category="app">
+                    <div class="project-img">
+                        <img src="media/WhatsApp Image 2025-08-17 at 9.43.29 PM.jpeg" alt="Project 5">
+                    </div>
+                    <div class="project-info">
+                        <h3>House Chores</h3>
+                        <p>App Development</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fas fa-link"></i></a>
+                            <a href="https://github.com/Arindamghosh32/appreact_native" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card" data-category="design">
+                    <div class="project-img">
+                        <img src="images/project6.svg" alt="Project 6">
+                    </div>
+                    <div class="project-info">
+                        <h3>Project Title 6</h3>
+                        <p>Web</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fas fa-link"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Skills</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="skills-content">
+                <div class="skills-text">
+                    <h3>Technical Skills</h3>
+                    <p>I have experience with a wide range of technologies and tools. Here are some of my key technical skills:</p>
+                </div>
+                <div class="skills-bars">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <p>HTML/CSS</p>
+                            <p>90%</p>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <p>JavaScript</p>
+                            <p>85%</p>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <p>React</p>
+                            <p>80%</p>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <p>Node.js</p>
+                            <p>90%</p>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <p>Java</p>
+                            <p>90%</p>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <p>TypeScript</p>
+                            <p>65%</p>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 65%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>ghosharindam2822@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 8822132492</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>India</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Arindamghosh32" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/arindam-ghosh-bb4856272/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required>
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn primary-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Arindam Ghosh. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+     <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3.2.0/dist/email.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="js/main.js"></script>
+
+
+     <script>
+        emailjs.init("dWcEmXw0ttWURlY7t");
+     </script>
+
+     <script>
+  // Select the form
+  const contactForm = document.getElementById("contactForm");
+
+  contactForm.addEventListener("submit", function(e) {
+    e.preventDefault(); // prevent the page from reloading
+
+    // Get form values
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const subject = document.getElementById("subject").value;
+    const message = document.getElementById("message").value;
+
+    // Example using EmailJS
+    emailjs.send("service_ag9n4aa", "template_yzoyu8l", {
+      from_name: name,
+      from_email: email,
+      subject: subject,
+      message: message
+    })
+    .then(function(response) {
+       alert("Message sent successfully!");
+       contactForm.reset(); // clear the form
+    }, function(error) {
+       alert("Failed to send message. Please try again.");
+       console.error(error);
+    });
+  });
+</script>
+
+
+
+
+</body>
+</html>
